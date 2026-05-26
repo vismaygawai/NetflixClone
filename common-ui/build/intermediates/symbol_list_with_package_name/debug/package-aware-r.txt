@@ -1,0 +1,22 @@
+com.vismay.common
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_baseline_airplay
+drawable ic_baseline_arrow_back
+drawable ic_baseline_trending_up
+drawable ic_baseline_watch_later
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+raw movie_lottie
+string app_name
+style Theme_NetflixClone
+style Theme_NetflixClone_AppBarOverlay
+style Theme_NetflixClone_NoActionBar
+style Theme_NetflixClone_PopupOverlay
